@@ -18,8 +18,8 @@
 package org.fusesource.scalate.spring.view
 
 import _root_.java.util.Locale
-import _root_.javax.servlet.http.HttpServletRequest
-import _root_.javax.servlet.http.HttpServletResponse
+import _root_.jakarta.servlet.http.HttpServletRequest
+import _root_.jakarta.servlet.http.HttpServletResponse
 import _root_.org.fusesource.scalate.RenderContext
 import _root_.org.fusesource.scalate.servlet.ServletRenderContext
 import _root_.org.fusesource.scalate.servlet.ServletTemplateEngine
