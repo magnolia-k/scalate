@@ -21,8 +21,8 @@ import org.springframework.web.servlet.view.AbstractTemplateViewResolver
 import org.springframework.web.servlet.view.AbstractUrlBasedView
 import org.springframework.web.context.ServletConfigAware
 import org.fusesource.scalate.servlet.ServletTemplateEngine
-import javax.servlet.ServletConfig
-import javax.servlet.ServletContext
+import jakarta.servlet.ServletConfig
+import jakarta.servlet.ServletContext
 import java.util.Enumeration
 import scala.jdk.CollectionConverters._
 
